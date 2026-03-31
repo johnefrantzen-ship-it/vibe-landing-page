@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rethink+Sans:wght@400;500;600;700&family=Roboto+Flex:opsz,wght@8..144,400;500&display=swap');
+
+:root {
+  --Background-Default-Default: #ffffff;
+  --Background-Brand-Default: #2C2C2C;
+  --Background-Brand-Tertiary: #F5F5F5;
+  --Text-Default-Default: #1E1E1E;
+  --Text-Neutral-Default: #303030;
+  --Text-Default-Tertiary: #B3B3B3;
+  --Text-Brand-On-Brand: #F5F5F5;
+  --Border-Default-Default: #D9D9D9;
+  --Border-Brand-Default: #2C2C2C;
+  --Border-Neutral-Default: #303030;
+
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  background-color: #FFFFFF;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+#root {
+  width: 100%;
+}
+
+/* Feature Placeholder Utility */
+.visual-placeholder {
+  width: 100%;
+  height: 100%;
+  background: #EAEAEA;
+  border-radius: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: inset 0px 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.placeholder-text {
+  color: #9E9E9E;
+  font-size: 16px;
+  font-family: 'Roboto Flex', sans-serif;
+  font-weight: 500;
+}
+
+/* Feature Asset Global Styling for Drop Shadow Bleed */
+.feature-visual-asset {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 115%;
+  /* Scale up the image to counteract the baked-in transparent shadow padding */
+  height: auto;
+  max-width: none;
+  max-height: none;
+  pointer-events: none;
+  /* Let clicks pass through transparent shadow bounds */
+  object-fit: contain;
+}
+
+/* Fluid Responsive Container */
+.feature-visual-container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    aspect-ratio: 500 / 550;
+    flex-shrink: 0;
+    margin: 0 auto; /* Center on mobile blocks */
+}

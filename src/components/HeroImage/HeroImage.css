@@ -1,0 +1,37 @@
+.hero-img-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 200px 128px 200px;
+    /* Add bottom padding to separate from next section */
+    box-sizing: border-box;
+}
+
+.hero-img-static-wrapper {
+    width: 100%;
+    max-width: 1389px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-static-image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    /* Maintain a slight shadow to make it pop similarly to the previous design if desired, or let the image shadow do the work. The attached image already has shadows. */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1400px) {
+    .hero-img-container {
+        padding: 0 64px 64px 64px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-img-container {
+        padding: 0 24px 32px 24px;
+    }
+}

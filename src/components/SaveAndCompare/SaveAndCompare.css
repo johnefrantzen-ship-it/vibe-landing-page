@@ -1,0 +1,258 @@
+.save-compare-wrapper {
+    width: 100%;
+    padding: 0 200px 64px 200px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 100px;
+}
+
+.save-compare-container {
+    width: 100%;
+    max-width: 1389px;
+    height: 850px;
+    padding: 150px;
+    background: linear-gradient(180deg, #F5F5F5 0%, #E8E8E8 100%);
+    border-radius: 72px;
+    display: inline-flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 150px;
+    box-sizing: border-box;
+}
+
+/* Left Content */
+.save-compare-content {
+    flex: 1 1 0;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.save-compare-icon-wrapper {
+    width: 56px;
+    height: 56px;
+    background-color: rgb(217, 217, 217);
+    border-radius: 24px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.save-compare-icon-inner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+}
+
+.save-compare-text-group {
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.save-compare-title {
+    align-self: stretch;
+    margin: 0;
+    color: rgb(30, 30, 30);
+    font-size: 32px;
+    font-family: 'Roboto Flex', sans-serif;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.8px;
+    word-wrap: break-word;
+}
+
+.save-compare-subtitle {
+    align-self: stretch;
+    margin: 0;
+    color: rgb(48, 48, 48);
+    font-size: 16px;
+    font-family: 'Roboto Flex', sans-serif;
+    font-weight: 500;
+    letter-spacing: -0.8px;
+    word-wrap: break-word;
+}
+
+/* Right Visual Composition (Scattered Cards) */
+
+
+.scattered-card {
+    width: 181px;
+    height: 246px;
+    position: absolute;
+    border-radius: 28px;
+    box-shadow: 0px 36px 36px rgba(0, 0, 0, 0.17);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.scattered-card:hover {
+    z-index: 10 !important;
+    transform: scale(1.05) rotate(0deg) !important;
+    box-shadow: 0px 48px 48px rgba(0, 0, 0, 0.25);
+}
+
+/* Base placements mapped from Figma coordinates */
+.card-scat-1 {
+    left: 4.95px;
+    top: 309.63px;
+    transform: rotate(-14deg);
+    background: #EAE4D9;
+    z-index: 3;
+}
+
+.card-scat-2 {
+    left: 28.87px;
+    top: 0px;
+    transform: rotate(7deg);
+    background: #E6E6E1;
+    z-index: 1;
+}
+
+.card-scat-3 {
+    left: 286.06px;
+    top: 9px;
+    transform: rotate(-7deg);
+    background: #EBECE6;
+    z-index: 2;
+}
+
+.card-scat-4 {
+    left: 341.21px;
+    top: 199px;
+    transform: rotate(29deg);
+    background: #EEEDE8;
+    z-index: 4;
+}
+
+.scat-img-box {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 16px;
+}
+
+.scat-img-box img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+}
+
+.scat-content {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.scat-name {
+    color: #1F1F1F;
+    font-size: 12px;
+    font-family: 'Roboto Flex', sans-serif;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.scat-price {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.scat-val {
+    color: #1F1F1F;
+    font-size: 16px;
+    font-family: 'Roboto Flex', sans-serif;
+    font-weight: 500;
+}
+
+.scat-curr {
+    color: #686868;
+    font-size: 16px;
+    font-family: 'SF Pro', sans-serif;
+    font-weight: 510;
+}
+
+/* Responsiveness */
+@media (max-width: 1300px) {
+    .save-compare-wrapper {
+        padding: 0 64px 64px 64px;
+    }
+
+    .save-compare-container {
+        padding: 64px;
+        gap: 64px;
+        height: auto;
+    }
+}
+
+@media (max-width: 1024px) {
+    .save-compare-container {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+        padding: 64px 48px;
+    }
+
+    .save-compare-content {
+        align-items: center;
+    }
+
+    .save-compare-text-group {
+        align-items: center;
+    }
+
+    .save-compare-title,
+    .save-compare-subtitle {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .save-compare-content {
+        gap: 16px;
+    }
+    .save-compare-text-group {
+        gap: 4px;
+    }
+    
+    .save-compare-wrapper {
+        padding: 0 24px 32px 24px;
+    }
+
+    .save-compare-container {
+        border-radius: 40px;
+        padding: 48px 24px;
+        gap: 48px;
+    }
+
+    .save-compare-title {
+        font-size: 32px;
+    }
+
+    .save-compare-subtitle {
+        font-size: 18px;
+    }
+
+    
+}

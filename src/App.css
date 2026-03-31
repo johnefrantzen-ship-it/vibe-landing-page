@@ -1,0 +1,6 @@
+/* Clear default Vite App.css styles */
+#root {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
